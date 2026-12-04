@@ -1,1 +1,1 @@
-
+# This folder shows screenahots of my model project for a module based on the content creation pipeline for videogames. The tools i used are Blender, Substance painter, Maya and imported all the different parts into Unreal engine where I combined them into a functioning model with textures and a walking animation. My full report is also uploaded which goes more into detail about this work.
